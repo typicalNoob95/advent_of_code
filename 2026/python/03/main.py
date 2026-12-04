@@ -4,6 +4,13 @@ with open("2026/python/03/input.txt", "r") as input:
     for line in input.readlines():
         grid.append([c for c in line.strip()])
 
+tree_positions = set(
+                        (y,x)
+                        for y, line in enumerate(grid) 
+                        for x, c in enumerate(line) 
+                        if c == "#"
+                    )
+
 grid_height = len(grid)
 grid_width = len(grid[0])
 
@@ -11,23 +18,22 @@ number_of_squares = 0
 
 for y in range(0, grid_height):
     for x in range(0, grid_width):
-        actual_position = grid[y][x]
-        if actual_position == "#":
+        if (y, x) in tree_positions:
                 for distance in range(1, grid_width):
-                    if y+distance >= grid_height or x+distance >= grid_width:
-                        continue
-                    if grid[y][x+distance] == "#" and grid[y+distance][x] == "#" and grid[y+distance][x+distance] == "#":
+                    # calculate all the position for this distance for a tree square to be valid
+                    calculated_positions = (
+                        (y, x+distance),
+                        (y+distance, x),
+                        (y+distance, x+distance)
+                    )
+
+                    # Check that they are all in the tree positions set
+                    if all(calculated_position in tree_positions for calculated_position in calculated_positions):
                         number_of_squares += 1
 
 print(f"part one: {number_of_squares}")
 
 number_of_squares = 0
-tree_positions = set(
-                        (y,x)
-                        for y, line in enumerate(grid) 
-                        for x, c in enumerate(line) 
-                        if c == "#"
-                    )
 
 for i, (y1, x1) in enumerate(tree_positions):
     for j, (y2, x2) in enumerate(tree_positions):
