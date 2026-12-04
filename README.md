@@ -11,7 +11,7 @@ Si t'es icitte pour voir du bon code, vire de bord tout de suite. Vlà l'histoir
 * **Jours 13 à 18 :** Ça ressemble au fond de la bol après un est* de brosse : c'est dégeulasse, mais ça fait du bien quand sa sort de toi.
 * **Jours 19 à 25 :** Essaye même pas de catcher... moi non plus je comprend rien... 
 
-### ⚠️ Avis aux curieux
+### ⚠️ Avis aux ouéreux
 * **Mettez jamais ce code-là en production.** Si t'as appris à programmer avec Copilot ou cCaude au moins prends pas n'importe quoi d'internet pour ta job.
 * **Montre pas ça à un vra programmeur**, y va rire de moé.
 * **Performance :** Si ton ordi brûle pas, st'optimisé.
