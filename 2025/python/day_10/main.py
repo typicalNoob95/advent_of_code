@@ -4,6 +4,8 @@ from pathlib import Path
 SAMPLE_PATH = Path(__file__).parent / "sample.txt"
 INPUT_PATH = Path(__file__).parent / "input.txt"
 
+def parse_
+
 def part_one(machines: list[dict]):
    pass
 
